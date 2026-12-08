@@ -14,7 +14,7 @@
        <br>‧₊˚⊹--ㅤ<img src=https://file.garden/aKzMGI-7QmDUaY89/emoji%20stuff/purple/ghosties.gif>ㅤ┃ ㅤ⤷ㅤ{ <b>MACAQUE</b> } ✧˚ <sub>⋆｡˚</sub> 
      <br>┃ㅤㅤㅤㅤㅤㅤ<sup>꒷꒦︶</sup>   
     <br>【 <i>HE / THEY </i> 】ㅤ★ˎˊ˗ㅤ꒰🌒꒱ㅤㅤㅤ~ <img src=https://file.garden/aKzMGI-7QmDUaY89/emoji%20stuff/aroacecatXS.png title="AroAce"> <img src=https://file.garden/aKzMGI-7QmDUaY89/emoji%20stuff/demiboycat.png title="Demi-Boy"> ~ 
-    <br>⊱ <sup>✧</sup><sub>LVL <b>19</b></sub> // <i>BLACK POC</i>
+    <br>⊱ <sup>✧</sup><sub>LVL <b>20</b></sub> // <i>BLACK POC</i>
     <br>︶︶︶︶︶︶
    </div>
    <div id="divider" align=center>
